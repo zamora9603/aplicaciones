@@ -2,19 +2,36 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aplicaciones Zamora</title>
+<meta property="og:title" content="Aplicaciones Zamora"><meta property="og:description" content="Aplicaciones para Android">
 <style>
 body{margin:0;font-family:system-ui,sans-serif;background:#0f172a;color:#fff}
 main{max-width:520px;margin:0 auto;padding:24px 16px}
-section{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#16213e;border:1px solid #2c3a60;border-radius:16px;padding:16px;margin:12px 0}
+section{background:#16213e;border:1px solid #2c3a60;border-radius:16px;padding:16px;margin:12px 0}
 h1{font-size:24px}h2{font-size:18px;margin:0}p{margin:4px 0 0;color:#b8c4dc;font-size:14px}
-a{background:#ffc53d;color:#16213e;font-weight:700;text-decoration:none;border-radius:12px;padding:12px 16px}
+li{margin:8px 0;color:#dbe3f5}
+.ficha{display:block;color:inherit;text-decoration:none}
+.mas{color:#ffc53d}
+.botones{display:flex;gap:10px;margin-top:14px}
+.botones>*{flex:1;text-align:center;font:700 16px system-ui,sans-serif;border-radius:12px;padding:12px;text-decoration:none;border:2px solid #ffc53d;cursor:pointer}
+.descargar{background:#ffc53d;color:#16213e}
+.compartir{background:transparent;color:#ffc53d}
 </style></head><body><main>
 <h1>Aplicaciones Zamora</h1>
-<p>Para Android. Al descargar, abre el archivo e instala.</p>
-<section><div><h2>La Bolita de Itachi</h2><p>Versión 1.2.1 · 49 MB</p></div><a href="https://github.com/zamora9603/aplicaciones/releases/download/la_bolita_de_itachi/la_bolita_de_itachi_1.2.1.apk">Descargar</a></section>
-<section><div><h2>Cójelo Fijo</h2><p>Versión 1.8.3 · 49 MB</p></div><a href="https://github.com/zamora9603/aplicaciones/releases/download/CojeloFijo/CojeloFijo_1.8.3.apk">Descargar</a></section>
-<section><div><h2>ContraPick</h2><p>Versión 1.3.1 · 15 MB</p></div><a href="https://github.com/zamora9603/aplicaciones/releases/download/contrapick/contrapick_1.3.1.apk">Descargar</a></section>
-<section><div><h2>Nauta Login</h2><p>Versión 1.1.1 · 8 MB</p></div><a href="https://github.com/zamora9603/aplicaciones/releases/download/nauta_login/nauta_login_1.1.1.apk">Descargar</a></section>
-<section><div><h2>Asistencia</h2><p>Versión 1.0.0 · 54 MB</p></div><a href="https://github.com/zamora9603/aplicaciones/releases/download/asistencia/asistencia_1.0.0.apk">Descargar</a></section>
-<section><div><h2>Convertidor PDF a Word</h2><p>Versión 1.4 · 30 MB</p></div><a href="https://github.com/zamora9603/aplicaciones/releases/download/convertidor_pdf_a_word/convertidor_pdf_a_word_1.4.apk">Descargar</a></section>
-</main></body></html>
+<p>Para Android. Toca una app para ver de qué trata.</p>
+<section><a class="ficha" href="bolita/"><h2>La Bolita de Itachi</h2><p>Listas, estadísticas y cuentas del cierre.</p><p>Versión 1.2.1 · 49 MB · <span class="mas">Ver más ›</span></p></a><div class="botones"><a class="descargar" href="https://github.com/zamora9603/aplicaciones/releases/download/la_bolita_de_itachi/la_bolita_de_itachi_1.2.1.apk">Descargar</a><button class="compartir" data-ruta="bolita/" data-nombre="La Bolita de Itachi" onclick="compartir(this)">Compartir</button></div></section>
+<section><a class="ficha" href="cojelo-fijo/"><h2>Cójelo Fijo</h2><p>Estadísticas de los sorteos de Florida.</p><p>Versión 1.8.3 · 49 MB · <span class="mas">Ver más ›</span></p></a><div class="botones"><a class="descargar" href="https://github.com/zamora9603/aplicaciones/releases/download/CojeloFijo/CojeloFijo_1.8.3.apk">Descargar</a><button class="compartir" data-ruta="cojelo-fijo/" data-nombre="Cójelo Fijo" onclick="compartir(this)">Compartir</button></div></section>
+<section><a class="ficha" href="contrapick/"><h2>ContraPick</h2><p>Elige héroes contra el equipo enemigo.</p><p>Versión 1.3.1 · 15 MB · <span class="mas">Ver más ›</span></p></a><div class="botones"><a class="descargar" href="https://github.com/zamora9603/aplicaciones/releases/download/contrapick/contrapick_1.3.1.apk">Descargar</a><button class="compartir" data-ruta="contrapick/" data-nombre="ContraPick" onclick="compartir(this)">Compartir</button></div></section>
+<section><a class="ficha" href="nauta-login/"><h2>Nauta Login</h2><p>Inicia sesión en Nauta desde una app.</p><p>Versión 1.1.1 · 8 MB · <span class="mas">Ver más ›</span></p></a><div class="botones"><a class="descargar" href="https://github.com/zamora9603/aplicaciones/releases/download/nauta_login/nauta_login_1.1.1.apk">Descargar</a><button class="compartir" data-ruta="nauta-login/" data-nombre="Nauta Login" onclick="compartir(this)">Compartir</button></div></section>
+<section><a class="ficha" href="asistencia/"><h2>Asistencia</h2><p>Control de asistencia de trabajadores.</p><p>Versión 1.0.0 · 54 MB · <span class="mas">Ver más ›</span></p></a><div class="botones"><a class="descargar" href="https://github.com/zamora9603/aplicaciones/releases/download/asistencia/asistencia_1.0.0.apk">Descargar</a><button class="compartir" data-ruta="asistencia/" data-nombre="Asistencia" onclick="compartir(this)">Compartir</button></div></section>
+<section><a class="ficha" href="convertidor-pdf/"><h2>Convertidor PDF a Word</h2><p>Convierte PDF, Word y fotos.</p><p>Versión 1.4 · 30 MB · <span class="mas">Ver más ›</span></p></a><div class="botones"><a class="descargar" href="https://github.com/zamora9603/aplicaciones/releases/download/convertidor_pdf_a_word/convertidor_pdf_a_word_1.4.apk">Descargar</a><button class="compartir" data-ruta="convertidor-pdf/" data-nombre="Convertidor PDF a Word" onclick="compartir(this)">Compartir</button></div></section>
+</main>
+<script>
+function compartir(boton){
+  var url = new URL(boton.dataset.ruta, location.href).href;
+  if (navigator.share) { navigator.share({title: boton.dataset.nombre, url: url}).catch(function(){}); return; }
+  if (navigator.clipboard) { navigator.clipboard.writeText(url).then(function(){ boton.textContent = "Enlace copiado"; },
+    function(){ prompt("Copia el enlace", url); }); return; }
+  prompt("Copia el enlace", url);
+}
+</script>
+</body></html>

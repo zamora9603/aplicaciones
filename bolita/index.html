@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Bolita de Itachi</title>
+<meta property="og:title" content="La Bolita de Itachi"><meta property="og:description" content="Listas, estadísticas y cuentas del cierre.">
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#0f172a;color:#fff}
+main{max-width:520px;margin:0 auto;padding:24px 16px}
+section{background:#16213e;border:1px solid #2c3a60;border-radius:16px;padding:16px;margin:12px 0}
+h1{font-size:24px}h2{font-size:18px;margin:0}p{margin:4px 0 0;color:#b8c4dc;font-size:14px}
+li{margin:8px 0;color:#dbe3f5}
+.ficha{display:block;color:inherit;text-decoration:none}
+.mas{color:#ffc53d}
+.botones{display:flex;gap:10px;margin-top:14px}
+.botones>*{flex:1;text-align:center;font:700 16px system-ui,sans-serif;border-radius:12px;padding:12px;text-decoration:none;border:2px solid #ffc53d;cursor:pointer}
+.descargar{background:#ffc53d;color:#16213e}
+.compartir{background:transparent;color:#ffc53d}
+</style></head><body><main>
+<section><h1>La Bolita de Itachi</h1><p>Listas, estadísticas y cuentas del cierre.</p><p>Versión 1.2.1 · 49 MB · Android</p><ul><li>Pega las listas recibidas por WhatsApp</li><li>Calcula estadísticas por número</li><li>Saca la cuenta de cada lista y del cierre</li><li>Requiere licencia</li></ul><div class="botones"><a class="descargar" href="https://github.com/zamora9603/aplicaciones/releases/download/la_bolita_de_itachi/la_bolita_de_itachi_1.2.1.apk">Descargar</a><button class="compartir" data-ruta="./" data-nombre="La Bolita de Itachi" onclick="compartir(this)">Compartir</button></div><p>Al terminar la descarga, abre el archivo e instala.</p></section>
+</main>
+<script>
+function compartir(boton){
+  var url = new URL(boton.dataset.ruta, location.href).href;
+  if (navigator.share) { navigator.share({title: boton.dataset.nombre, url: url}).catch(function(){}); return; }
+  if (navigator.clipboard) { navigator.clipboard.writeText(url).then(function(){ boton.textContent = "Enlace copiado"; },
+    function(){ prompt("Copia el enlace", url); }); return; }
+  prompt("Copia el enlace", url);
+}
+</script>
+</body></html>
