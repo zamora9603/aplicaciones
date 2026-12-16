@@ -3,6 +3,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nauta Login</title>
 <meta property="og:title" content="Nauta Login"><meta property="og:description" content="Conéctate a Nauta sin pelearte con el portal.">
+<meta property="og:image" content="https://zamora9603.github.io/aplicaciones/nauta-login/icono.png"><meta name="twitter:card" content="summary">
+<link rel="icon" href="https://zamora9603.github.io/aplicaciones/nauta-login/icono.png"><link rel="apple-touch-icon" href="https://zamora9603.github.io/aplicaciones/nauta-login/icono.png">
 <style>
 body{margin:0;font-family:system-ui,sans-serif;background:#0f172a;color:#fff}
 main{max-width:520px;margin:0 auto;padding:24px 16px}
@@ -13,12 +15,16 @@ li{margin:8px 0;color:#dbe3f5}
 ul{padding-left:20px}section>h2{margin-top:18px}
 .ficha{display:block;color:inherit;text-decoration:none}
 .mas{color:#ffc53d}
+.cabeza{display:flex;align-items:center;gap:14px}
+.cabeza img{width:60px;height:60px;border-radius:14px;flex:none}
+.portada{text-align:center}
+.portada img{width:112px;height:112px;border-radius:26px}
 .botones{display:flex;gap:10px;margin-top:14px}
 .botones>*{flex:1;text-align:center;font:700 16px system-ui,sans-serif;border-radius:12px;padding:12px;text-decoration:none;border:2px solid #ffc53d;cursor:pointer}
 .descargar{background:#ffc53d;color:#16213e}
 .compartir{background:transparent;color:#ffc53d}
 </style></head><body><main>
-<section><h1>Nauta Login</h1><p>Versión 1.1.1 · 8 MB · Android</p><p class="texto">Nauta Login es una aplicación para entrar a la WiFi de ETECSA sin abrir el navegador. Guardas tu cuenta una vez y la próxima te conectas con un toque.</p><p class="texto">Mientras navegas te muestra el tiempo que te queda y te avisa antes de que se agote, para que no te coja por sorpresa.</p><h2>Con ella puedes</h2><ul><li>Guarda varias cuentas y ponles un nombre</li><li>Tiempo restante de la sesión</li><li>Avisos cuando queda poco tiempo</li><li>Cierre de sesión desde la misma app</li></ul><div class="botones"><a class="descargar" href="https://github.com/zamora9603/aplicaciones/releases/download/nauta_login/nauta_login_1.1.1.apk">Descargar</a><button class="compartir" data-ruta="./" data-nombre="Nauta Login" onclick="compartir(this)">Compartir</button></div><p>Al terminar la descarga, abre el archivo e instala.</p></section>
+<section><div class="portada"><img src="icono.png" alt="Icono de Nauta Login"><h1>Nauta Login</h1></div><p>Versión 1.1.1 · 8 MB · Android</p><p class="texto">Nauta Login es una aplicación para entrar a la WiFi de ETECSA sin abrir el navegador. Guardas tu cuenta una vez y la próxima te conectas con un toque.</p><p class="texto">Mientras navegas te muestra el tiempo que te queda y te avisa antes de que se agote, para que no te coja por sorpresa.</p><h2>Con ella puedes</h2><ul><li>Guarda varias cuentas y ponles un nombre</li><li>Tiempo restante de la sesión</li><li>Avisos cuando queda poco tiempo</li><li>Cierre de sesión desde la misma app</li></ul><div class="botones"><a class="descargar" href="https://github.com/zamora9603/aplicaciones/releases/download/nauta_login/nauta_login_1.1.1.apk">Descargar</a><button class="compartir" data-ruta="./" data-nombre="Nauta Login" onclick="compartir(this)">Compartir</button></div><p>Al terminar la descarga, abre el archivo e instala.</p></section>
 </main>
 <script>
 function compartir(boton){
