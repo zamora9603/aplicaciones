@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Generador de licencias para Windows</title>
+<meta property="og:title" content="Generador de licencias para Windows"><meta property="og:description" content="Crea códigos de licencia en tu computadora.">
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#0f172a;color:#fff}
+main{max-width:520px;margin:0 auto;padding:24px 16px}
+section{background:#16213e;border:1px solid #2c3a60;border-radius:16px;padding:16px;margin:12px 0}
+h1{font-size:24px}h2{font-size:18px;margin:0}p{margin:4px 0 0;color:#b8c4dc;font-size:14px}
+li{margin:8px 0;color:#dbe3f5}
+.texto{color:#dbe3f5;font-size:16px;line-height:1.5;margin:14px 0}
+ul{padding-left:20px}section>h2{margin-top:18px}
+.ficha{display:block;color:inherit;text-decoration:none}
+.mas{color:#ffc53d}
+.botones{display:flex;gap:10px;margin-top:14px}
+.botones>*{flex:1;text-align:center;font:700 16px system-ui,sans-serif;border-radius:12px;padding:12px;text-decoration:none;border:2px solid #ffc53d;cursor:pointer}
+.descargar{background:#ffc53d;color:#16213e}
+.compartir{background:transparent;color:#ffc53d}
+</style></head><body><main>
+<section><h1>Generador de licencias para Windows</h1><p>Versión 1.0.0 · 0 MB · Windows</p><p class="texto">Generador de licencias para Windows crea los códigos que activan una aplicación en el teléfono de cada cliente, con su fecha de vencimiento.</p><p class="texto">Es portable: no se instala y guarda las llaves y el registro en la carpeta GeneradorDatos, junto al programa.</p><h2>Con ella puedes</h2><ul><li>Licencias por días o hasta una fecha</li><li>Copiar el código o enviarlo por WhatsApp</li><li>Registro de clientes con copia de seguridad</li><li>Funciona sin Internet</li></ul><p class="texto">Usa Microsoft Edge o Google Chrome. Si Windows muestra un aviso azul, pulsa Más información y luego Ejecutar de todas formas.</p><div class="botones"><a class="descargar" href="https://github.com/zamora9603/aplicaciones/releases/download/generador_de_licencias_windows/generador_de_licencias_windows_1.0.0.exe">Descargar</a><button class="compartir" data-ruta="./" data-nombre="Generador de licencias para Windows" onclick="compartir(this)">Compartir</button></div><p>Al terminar la descarga, abre el archivo e instala.</p></section>
+</main>
+<script>
+function compartir(boton){
+  var url = new URL(boton.dataset.ruta, location.href).href;
+  if (navigator.share) { navigator.share({title: boton.dataset.nombre, url: url}).catch(function(){}); return; }
+  if (navigator.clipboard) { navigator.clipboard.writeText(url).then(function(){ boton.textContent = "Enlace copiado"; },
+    function(){ prompt("Copia el enlace", url); }); return; }
+  prompt("Copia el enlace", url);
+}
+</script>
+</body></html>
